@@ -18,8 +18,10 @@ repositorio-TI26-Barrera/
 │   ├── raw/
 │   │   └── retail_store_inventory.csv
 │   └── processed/
+│       └── retail_inventory_processed.csv
 ├── notebooks/
 │   ├── 01_EDA.ipynb
+│   ├── 02_prepocessing.ipynb
 └── docs/
     ├── figures/
     ├── informe_final.pdf
