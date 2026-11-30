@@ -23,6 +23,7 @@ repositorio-TI26-Barrera/
 │   ├── 01_EDA.ipynb
 │   ├── 02_prepocessing.ipynb
 │   ├── 03_supervised_model.ipynb
+│   ├── 04_unsupervised_model.ipynb
 └── docs/
     ├── figures/
     ├── informe_final.pdf
