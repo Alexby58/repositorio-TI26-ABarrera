@@ -25,6 +25,7 @@ repositorio-TI26-Barrera/
 │   ├── 03_supervised_model.ipynb
 │   ├── 04_unsupervised_model.ipynb
 │   ├── 05_reinforcement_learning.ipynb
+│   ├── 06_model_comparison.ipynb
 └── docs/
     ├── figures/
     ├── informe_final.pdf
